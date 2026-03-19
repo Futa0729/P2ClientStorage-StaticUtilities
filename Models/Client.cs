@@ -8,6 +8,11 @@ namespace CompanyManagement.Models
         public DateTime CreatedOn { get; set; }
         private bool IsActive;
 
+        public bool ActiveOrNot
+        {
+            get { return IsActive; }
+        }
+
         // Constructor A
         public Client (string name, string email)
         {

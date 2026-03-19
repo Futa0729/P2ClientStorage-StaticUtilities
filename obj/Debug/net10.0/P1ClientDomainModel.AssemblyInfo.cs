@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("P1ClientDomainModel")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8eb1ffffa4d71ae6c68f919090ac55b7c5e8cf58")]
 [assembly: System.Reflection.AssemblyProductAttribute("P1ClientDomainModel")]
 [assembly: System.Reflection.AssemblyTitleAttribute("P1ClientDomainModel")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
